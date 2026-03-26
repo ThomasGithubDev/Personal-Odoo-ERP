@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Odoo
+*.log
+*.sqlite3
+
+# Env
+.env
+
+# Docker
+*.pid
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
