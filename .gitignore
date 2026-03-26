@@ -1,6 +1,7 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
 
 # Odoo
 *.log
@@ -18,3 +19,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+odoo-web-data/
+pgdata/
